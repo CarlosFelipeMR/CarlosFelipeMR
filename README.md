@@ -17,7 +17,7 @@ Estudante de **Sistemas de Informação** no IFNMG - Campus Januária.Estou apre
 
 ## 📚 Estudando agora
 
-- Banco de dados: modelagem ER, mapeamento lógico e MySQL
+- Redes de computadores
 - Estruturas de dados em C
 - Programação orientada a objetos em Java
 
